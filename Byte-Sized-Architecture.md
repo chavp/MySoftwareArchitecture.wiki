@@ -25,3 +25,7 @@
 - ช่วยให้ทีมมองเห็นระบบจากหลากหลายมุมมอง
 
 แนวทางนี้ถูกพัฒนาขึ้นโดย Andrea Magnorsky เมื่อทำงานกับ UK broadcaster ITV และเป็นส่วนหนึ่งของ Open Practice Library
+
+***
+
+Source: https://www.infoq.com/news/2025/09/open-practices-for-ai-adoption/
