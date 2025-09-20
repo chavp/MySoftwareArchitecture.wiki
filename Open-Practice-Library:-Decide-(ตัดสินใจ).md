@@ -1,4 +1,4 @@
-#### [What If...](https://openpracticelibrary.com/practice/what-if/)
+## [What If...](https://openpracticelibrary.com/practice/what-if/)
 
 **"What If..."** เป็นกิจกรรมทีมที่มุ่งเน้นการระบุ "กฎเกณฑ์" หรือ "บรรทัดฐาน" ปัจจุบันรอบๆ ความท้าทายใดความท้าทายหนึ่ง แล้วลบกฎเกณฑ์หรือบรรทัดฐานหนึ่งข้อออกไปเพื่อขยายขอบเขตของไอเดียที่เป็นนวัตกรรม
 
