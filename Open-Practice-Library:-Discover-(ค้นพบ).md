@@ -1,4 +1,4 @@
-I'll fetch and explain the content from that URL for you.## อธิบาย "World Coffee" จาก Open Practice Library
+## [World Coffee](https://openpracticelibrary.com/practice/world-coffee/)
 
 **World Coffee** เป็นกระบวนการสนทนาที่มีโครงสร้าง ที่จำลองบรรยากาศผ่อนคลาย สร้างสรรค์ และน่าสนใจของร้านกาแฟ 
 
