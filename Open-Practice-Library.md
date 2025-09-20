@@ -6,7 +6,7 @@ Open Practice Library ช่วยให้บุคคล ทีม และ�
 
 ## โครงสร้างและแนวคิด
 
-Open Practice Library ถูกจัดระเบียบตาม Mobius Loop Model ซึ่งเป็นกระบวนการแบบวนซ้ำสำหรับการพัฒนาผลิตภัณฑ์ดิจิทัลอย่างรวดเร็ว โดยแบ่งออกเป็น 4 ส่วนหลัก: Discover (ค้นพบ), Decide (ตัดสินใจ), Deliver (ส่งมอบ), และ [Foundation (รากฐาน)](https://github.com/chavp/MySoftwareArchitecture/wiki/Open-Practice-Library:-Foundation-(%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%90%E0%B8%B2%E0%B8%99))
+Open Practice Library ถูกจัดระเบียบตาม Mobius Loop Model ซึ่งเป็นกระบวนการแบบวนซ้ำสำหรับการพัฒนาผลิตภัณฑ์ดิจิทัลอย่างรวดเร็ว โดยแบ่งออกเป็น 4 ส่วนหลัก: [Discover (ค้นพบ)](https://github.com/chavp/MySoftwareArchitecture/wiki/Open-Practice-Library:-Discover-(%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%9E%E0%B8%9A)), Decide (ตัดสินใจ), Deliver (ส่งมอบ), และ [Foundation (รากฐาน)](https://github.com/chavp/MySoftwareArchitecture/wiki/Open-Practice-Library:-Foundation-(%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%90%E0%B8%B2%E0%B8%99))
 
 ## เนื้อหาในไลบรารี
 
