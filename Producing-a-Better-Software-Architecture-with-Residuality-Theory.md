@@ -18,5 +18,87 @@ Barry O'Reilly นำเสนอแนวคิด "Residuality Theory" ใน�
 - ให้เหตุผลเชิงทฤษฎีสำหรับแนวปฏิบัติที่สถาปนิกรุ่นพี่ใช้อยู่แล้ว และสร้างคำศัพท์ร่วมสำหรับทีม
 - ทำให้สถาปัตยกรรมชัดเจน กำหนดได้ดี และสอนง่ายขึ้น
 
+แสดงเป็นภาพ:
+
+```mermaid
+graph TB
+    subgraph traditional["❌ วิธีแบบดั้งเดิม (ล้มเหลว)"]
+        REQ["Requirements<br/>Engineering"]
+        RISK["Risk<br/>Management"]
+        REACT["React to<br/>Change"]
+        FAIL["❌ ล้าสมัย/ไม่เกี่ยวข้อง"]
+        
+        REQ --> FAIL
+        RISK --> FAIL
+        REACT --> FAIL
+    end
+    
+    subgraph residuality["✅ Residuality Theory Process"]
+        direction TB
+        
+        NAIVE["<b>1. Naive Architecture</b><br/>สถาปัตยกรรมเบื้องต้น<br/>แก้ปัญหาพื้นฐาน"]
+        
+        STRESS["<b>2. Random Stress Testing</b><br/>ทดสอบความเครียดแบบสุ่ม<br/>🔴 🟠 🟡 🟢 🔵"]
+        
+        ATTRACT["<b>3. Discover Attractors</b><br/>ค้นหาสถานะที่ระบบมักจะอยู่<br/>(Complex System States)"]
+        
+        RESIDUE["<b>4. Identify Residue</b><br/>ระบุ 'เศษที่เหลือ'<br/>ในแต่ละ Attractor"]
+        
+        IMPROVE["<b>5. Improve Architecture</b><br/>ปรับปรุงสถาปัตยกรรม<br/>ให้อยู่รอดได้ดีขึ้น"]
+        
+        FINAL["<b>✓ Residual Architecture</b><br/>สถาปัตยกรรมที่รวม<br/>ทุก Residue เข้าด้วยกัน"]
+        
+        NAIVE --> STRESS
+        STRESS --> ATTRACT
+        ATTRACT --> RESIDUE
+        RESIDUE --> IMPROVE
+        IMPROVE --> FINAL
+        IMPROVE -.->|ทำซ้ำหลายรอบ| NAIVE
+    end
+    
+    subgraph benefits["💡 ประโยชน์"]
+        B1["✓ สร้างได้รวดเร็ว"]
+        B2["✓ อยู่รอดได้ดีกับ<br/>ความไม่แน่นอน"]
+        B3["✓ มีทฤษฎีรองรับ"]
+        B4["✓ สอนง่าย ชัดเจน"]
+        B5["✓ ติดตามการตัดสินใจได้"]
+    end
+    
+    FINAL -.-> benefits
+    
+    style traditional fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+    style residuality fill:#dbeafe,stroke:#3b82f6,stroke-width:3px
+    style benefits fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
+    
+    style NAIVE fill:#bfdbfe,stroke:#2563eb,stroke-width:2px
+    style STRESS fill:#93c5fd,stroke:#2563eb,stroke-width:2px
+    style ATTRACT fill:#60a5fa,stroke:#2563eb,stroke-width:2px
+    style RESIDUE fill:#60a5fa,stroke:#2563eb,stroke-width:2px
+    style IMPROVE fill:#93c5fd,stroke:#2563eb,stroke-width:2px
+    style FINAL fill:#86efac,stroke:#16a34a,stroke-width:3px
+    
+    style FAIL fill:#fecaca,stroke:#dc2626,stroke-width:2px
+    
+    style B1 fill:#fbbf24,stroke:#d97706
+    style B2 fill:#fbbf24,stroke:#d97706
+    style B3 fill:#fbbf24,stroke:#d97706
+    style B4 fill:#fbbf24,stroke:#d97706
+    style B5 fill:#fbbf24,stroke:#d97706
+```
+
+**ส่วนบน** - วิธีแบบดั้งเดิมที่มักล้มเหลว (Requirements, Risk Management, React to Change)
+
+**ส่วนกลาง** - กระบวนการของ Residuality Theory แบบวงจร:
+1. เริ่มจาก Naive Architecture (สถาปัตยกรรมเบื้องต้น)
+2. ทดสอบด้วย Random Stress (ความเครียดแบบสุ่ม)
+3. ค้นหา Attractors (สถานะที่ระบบมักจะอยู่)
+4. ระบุ Residue (เศษที่เหลือในแต่ละสถานการณ์)
+5. ปรับปรุงสถาปัตยกรรม
+6. ทำซ้ำหลายรอบ จนได้ Residual Architecture ที่สมบูรณ์
+
+**ด้านขวา** - แสดงประโยชน์ต่างๆ ที่ได้รับ
+
 **ข้อท้าทาย:**
 นักพัฒนาบางคนอาจประสบปัญหาในการเปลี่ยนจากความคิดแบบเชิงเส้นและตรรกะไปสู่เทคนิคที่ต้องใช้จินตนาการมากขึ้น
+
+แนวคิดสำคัญคือการ "ฝึก" สถาปัตยกรรมด้วยการทดสอบแบบสุ่ม แทนที่จะแค่ออกแบบแบบตายตัว เหมือนการฝึก Machine Learning model ด้วย training data นั่นเองครับ
