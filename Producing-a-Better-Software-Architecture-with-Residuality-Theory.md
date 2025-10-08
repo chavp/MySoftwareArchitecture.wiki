@@ -21,6 +21,10 @@ Barry O'Reilly นำเสนอแนวคิด "Residuality Theory" ใน�
 แสดงเป็นภาพ:
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 graph TB
     subgraph traditional["❌ วิธีแบบดั้งเดิม (ล้มเหลว)"]
         REQ["Requirements<br/>Engineering"]
