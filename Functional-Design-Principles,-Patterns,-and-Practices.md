@@ -31,13 +31,6 @@
     *   **DIP:** เป็นกลไกพื้นฐานที่ช่วยให้โมดูลระดับสูงไม่ขึ้นอยู่กับรายละเอียดระดับต่ำ โดยการชี้การพึ่งพาไปยังนามธรรม (abstractions)
 *   **Types:** Clojure ใช้ไลบรารี `clojure.spec` เพื่อกำหนดข้อจำกัดของชนิดข้อมูลและสร้างความสมบูรณ์ของชนิดข้อมูล (type integrity) อย่างเป็นทางการ แม้ในภาษาที่มีการพิมพ์แบบไดนามิก (dynamically typed)
 
-<p align="center">
-<img src="https://m.media-amazon.com/images/I/61uTo4QjyoL._SL1046_.jpg" 
-        alt="Picture" 
-        height="400" 
-        style="display: block; margin: 0 auto" />
-</p>
-
 **การปฏิบัติเชิงฟังก์ชัน (Functional Pragmatics) และ Design Patterns**
 
 *   **การทดสอบ (Tests):** วินัย **Test-Driven Development (TDD)** เป็นสากลและไม่ขึ้นอยู่กับภาษา ภาษา FP รองรับการทำ Mocking (การสร้าง Test Doubles) ได้ดีเนื่องจากมีกลไก Polymorphism นอกจากนี้ **Property-Based Testing** (เช่น QuickCheck) เป็นเทคนิคการวินิจฉัยที่มีประสิทธิภาพ โดยใช้การสุ่มสร้างอินพุตและการแยกข้อบกพร่องที่ทำงานได้ดีที่สุดกับฟังก์ชันบริสุทธิ์ (pure functions)
