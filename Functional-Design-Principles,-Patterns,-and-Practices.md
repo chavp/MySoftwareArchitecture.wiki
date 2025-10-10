@@ -1,5 +1,12 @@
 หนังสือเล่มนี้มีชื่อว่า **Functional Design: Principles, Patterns, and Practices** โดยเป็นส่วนหนึ่งของชุดหนังสือ Robert C. Martin Series ซึ่งมุ่งเป้าไปที่นักพัฒนาซอฟต์แวร์ หัวหน้าทีม นักวิเคราะห์ธุรกิจ และผู้จัดการที่ต้องการเพิ่มทักษะความชำนาญในระดับ Master Craftsman
 
+<p align="center">
+<img src="https://m.media-amazon.com/images/I/61uTo4QjyoL._SL1046_.jpg" 
+        alt="Picture" 
+        height="400" 
+        style="display: block; margin: 0 auto" />
+</p>
+
 **วัตถุประสงค์และกลุ่มเป้าหมาย**
 
 หนังสือเล่มนี้มุ่งเน้นสำหรับโปรแกรมเมอร์ที่ทำงานจริง (programmers in the trenches) ซึ่งต้องการเรียนรู้วิธีการใช้ภาษาโปรแกรมมิงเชิงฟังก์ชัน (Functional Programming: FP) เพื่อสร้างระบบจริง โดยเน้นที่หลักปฏิบัติ (pragmatics) มากกว่าทฤษฎีทางคณิตศาสตร์ที่ซับซ้อน (เช่น Monads หรือ Functors) หนังสือจะเปรียบเทียบและนำเสนอโครงสร้างการเขียนโค้ดที่พบบ่อยในภาษาเชิงวัตถุ (Object-Oriented: OO) เช่น Java กับภาษาเชิงฟังก์ชัน เช่น Clojure โดยเลือกใช้ **Clojure** ซึ่งเป็นภาษาที่มีไวยากรณ์เรียบง่าย (syntactically trivial) ทำให้ไม่เป็นอุปสรรคต่อการเรียนรู้แนวคิดการออกแบบเชิงฟังก์ชัน
