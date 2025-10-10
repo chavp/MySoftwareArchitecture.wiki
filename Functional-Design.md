@@ -333,9 +333,9 @@ public static class CartFunctions
 ## 📚 Patterns ที่เกี่ยวข้อง
 
 1. **[Railway-Oriented Programming](https://github.com/chavp/MySoftwareArchitecture/wiki/Railway%E2%80%90Oriented-Programming)** - จัดการ error แบบ functional
-2. **Maybe/Option Pattern** - จัดการ null แบบปลอดภัย
-3. **Either Pattern** - จัดการ success/failure
-4. **Function Currying** - แปลงฟังก์ชันหลาย parameter เป็นชุดฟังก์ชัน
+2. **[Maybe/Option Pattern](https://github.com/chavp/MySoftwareArchitecture/wiki/Maybe-Option-Pattern)** - จัดการ null แบบปลอดภัย
+3. **[Either Pattern](https://github.com/chavp/MySoftwareArchitecture/wiki/Either-Pattern)** - จัดการ success/failure
+4. **[Function Currying](https://github.com/chavp/MySoftwareArchitecture/wiki/Function-Currying)** - แปลงฟังก์ชันหลาย parameter เป็นชุดฟังก์ชัน
 5. **Higher-Order Functions** - ฟังก์ชันที่รับหรือคืนฟังก์ชัน
 
 ---
