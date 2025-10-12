@@ -1,4 +1,4 @@
-**Functional Design** คือแนวทางในการออกแบบซอフต์แวร์ที่เน้นการใช้ **functions (ฟังก์ชัน)** เป็นหน่วยพื้นฐานในการสร้างโปรแกรม โดยมีหลักการสำคัญคือ:
+**Functional Design** คือแนวทางในการออกแบบซอฟต์แวร์ที่เน้นการใช้ **functions (ฟังก์ชัน)** เป็นหน่วยพื้นฐานในการสร้างโปรแกรม โดยมีหลักการสำคัญคือ:
 
 1. **Pure Functions** - ฟังก์ชันที่ไม่มี side effects
 2. **Immutability** - ข้อมูลไม่เปลี่ยนแปลงหลังสร้าง
@@ -336,7 +336,7 @@ public static class CartFunctions
 2. **[Maybe/Option Pattern](https://github.com/chavp/MySoftwareArchitecture/wiki/Maybe-Option-Pattern)** - จัดการ null แบบปลอดภัย
 3. **[Either Pattern](https://github.com/chavp/MySoftwareArchitecture/wiki/Either-Pattern)** - จัดการ success/failure
 4. **[Function Currying](https://github.com/chavp/MySoftwareArchitecture/wiki/Function-Currying)** - แปลงฟังก์ชันหลาย parameter เป็นชุดฟังก์ชัน
-5. **Higher-Order Functions** - ฟังก์ชันที่รับหรือคืนฟังก์ชัน
+5. **[Higher-Order Functions](https://github.com/chavp/MySoftwareArchitecture/wiki/Higher%E2%80%90Order-Functions)** - ฟังก์ชันที่รับหรือคืนฟังก์ชัน
 
 ---
 
