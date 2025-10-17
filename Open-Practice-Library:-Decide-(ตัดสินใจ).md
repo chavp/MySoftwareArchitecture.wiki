@@ -141,14 +141,14 @@ User Story Mapping เป็นแนวทางการสร้าง releas
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│                    User Activities                        │
+│                    User Activities                       │
 │         (Backbone - แนวนอน)                              │
 ├──────────┬──────────┬──────────┬──────────┬──────────────┤
 │  Login   │  Browse  │  Select  │ Checkout │   Confirm    │
 ├──────────┼──────────┼──────────┼──────────┼──────────────┤
 │          │          │          │          │              │
 │  Tasks   │  Tasks   │  Tasks   │  Tasks   │   Tasks      │
-│  (แนวตั้ง│          │          │          │              │
+│  (แนวตั้ง  │          │          │          │              │
 │   ตาม    │          │          │          │              │
 │ ความสำคัญ)│          │          │          │              │
 │          │          │          │          │              │
@@ -210,8 +210,8 @@ Browse Products → Add to Cart → Checkout → Pay → Track Order
 ### E-commerce Application
 
 ```
-┌───────────────────────────────────────────────────────────────┐
-│ USER ACTIVITIES (Backbone)                                    │
+┌──────────────────────────────────────────────────────────────┐
+│ USER ACTIVITIES (Backbone)                                   │
 ├──────────┬──────────┬──────────┬──────────┬──────────────────┤
 │  Browse  │ Add Cart │ Checkout │   Pay    │   Track Order    │
 ├──────────┼──────────┼──────────┼──────────┼──────────────────┤
@@ -228,16 +228,16 @@ Browse Products → Add to Cart → Checkout → Pay → Track Order
 │ Compare  │ Save for │ Review   │ Crypto   │ Request refund   │
 │ products │ later    │ order    │          │                  │
 ├──────────┴──────────┴──────────┴──────────┴──────────────────┤
-│ ═══════════════════════════════════════════════════════════   │
-│ Release 1 (MVP - 2 weeks)                                     │
+│ ═══════════════════════════════════════════════════════════  │
+│ Release 1 (MVP - 2 weeks)                                    │
 │ - Basic search, add to cart, checkout, credit card payment   │
-├───────────────────────────────────────────────────────────────┤
-│ Release 2 (4 weeks)                                           │
+├──────────────────────────────────────────────────────────────┤
+│ Release 2 (4 weeks)                                          │
 │ - Filters, update quantity, shipping options, PayPal         │
-├───────────────────────────────────────────────────────────────┤
-│ Release 3 (6 weeks)                                           │
+├──────────────────────────────────────────────────────────────┤
+│ Release 3 (6 weeks)                                          │
 │ - Compare, save for later, coupons, order tracking           │
-└───────────────────────────────────────────────────────────────┘
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## วิธีการทำ User Story Mapping Workshop
