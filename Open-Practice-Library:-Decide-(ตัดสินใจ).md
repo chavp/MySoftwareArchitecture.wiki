@@ -107,8 +107,6 @@ WSJF = Cost of Delay ÷ Job Size
 
 **WSJF** เป็นเครื่องมือที่มีประสิทธิภาพสูงในการจัดลำดับความสำคัญของงานโดยพิจารณาทั้งคุณค่าและขนาดงาน ช่วยให้ทีมสามารถตัดสินใจได้อย่างมีเหตุผลและสื่อสารได้ชัดเจน
 
-***
-
 ## [User Story Mapping & Value Slicing](https://openpracticelibrary.com/practice/user-story-mapping/)
 
 **User Story Mapping** คือวิวัฒนาการของ Agile backlog แบบดั้งเดิม ที่ได้รับความนิยมโดย Jeff Patton ในปี 2008 เป็นเทคนิคการจัดการและวางแผน user stories แบบ visual ที่ช่วยให้เห็นภาพรวมของระบบและลำดับการทำงานได้ชัดเจนกว่า backlog แบบเดิม
