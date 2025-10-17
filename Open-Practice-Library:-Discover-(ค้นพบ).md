@@ -100,3 +100,196 @@
 เหมาะอย่างยิ่งสำหรับการเริ่มต้นเวิร์กช็อป เพราะช่วยสร้างบรรยากาศสำหรับการอภิปรายที่มีความหมายเกี่ยวกับสถานะปัจจุบันและทิศทางอนาคตขององค์กร
 
 แบบฝึกหัดนี้ไม่เพียงแต่จุดประกายความคิดสร้างสรรค์ แต่ยังส่งเสริมความเข้าใจร่วมกันภายในองค์กร เป็นวิธีที่ยอดเยี่ยมในการสำรวจมุมมองที่แตกต่างกันเกี่ยวกับปัจจุบันและอนาคตขององค์กร
+
+***
+
+## [Whole Product Plotting](https://openpracticelibrary.com/practice/whole-product-plotting/)
+
+**Whole Product Plotting** คือเทคนิคการวางแผนและกำหนดขอบเขตฟีเจอร์ของผลิตภัณฑ์หรือบริการแบบ visual โดยใช้การวาดวงกลมซ้อนกันหลายชั้น แต่ละชั้นแสดงถึงระดับรายละเอียดของผลิตภัณฑ์/บริการ
+
+## โครงสร้างของ Whole Product Plotting
+
+วงกลมประกอบด้วยชั้นต่างๆ ดังนี้:
+
+1. **Core (ศูนย์กลาง)** - คุณสมบัติพื้นฐานของผลิตภัณฑ์/บริการ (Generic Product)
+2. **Minimal Conditions Circle** - ฟีเจอร์ที่จำเป็น (Must Haves)
+3. **Augmented Product Circle** - ฟีเจอร์เสริมที่เพิ่มมูลค่า
+4. **Potential Circle** - ฟีเจอร์ที่สร้างความแตกต่างและรักษาลูกค้า (Differentiation & Customer Retention)
+5. **วงกลมเพิ่มเติม** - ตามความจำเป็น
+
+## Visualization
+
+```
+┌─────────────────────────────────────┐
+│   Potential Circle                  │
+│   (Differentiation, Retention)      │
+│   ┌───────────────────────────┐     │
+│   │ Augmented Product         │     │
+│   │ ┌───────────────────┐     │     │
+│   │ │ Minimal Conditions│     │     │
+│   │ │ (Must Haves)      │     │     │
+│   │ │   ┌─────────┐     │     │     │
+│   │ │   │  Core   │     │     │     │
+│   │ │   │(Generic)│     │     │     │
+│   │ │   └─────────┘     │     │     │
+│   │ └───────────────────┘     │     │
+│   └───────────────────────────┘     │
+└─────────────────────────────────────┘
+```
+
+## รายละเอียดแต่ละชั้น
+
+### 1. **Core (Generic Product)**
+- คุณสมบัติพื้นฐานที่ผลิตภัณฑ์ทุกตัวในหมวดเดียวกันต้องมี
+- เป็นฟังก์ชันหลักที่ตอบโจทย์พื้นฐาน
+
+**ตัวอย่าง (แอพ E-commerce):**
+- ดูสินค้า
+- ใส่ตะกร้า
+- ชำระเงิน
+
+### 2. **Minimal Conditions (Must Haves)**
+- ฟีเจอร์ที่ลูกค้าคาดหวังและต้องมี
+- ถ้าไม่มีจะทำให้ผลิตภัณฑ์ใช้ไม่ได้หรือไม่น่าใช้
+
+**ตัวอย่าง:**
+- ระบบค้นหา
+- การจัดการบัญชี
+- ประวัติการสั่งซื้อ
+- การติดตามพัสดุ
+
+### 3. **Augmented Product**
+- ฟีเจอร์ที่เพิ่มมูลค่าให้ผลิตภัณฑ์
+- ทำให้ UX ดีขึ้น แต่ไม่จำเป็นต้องมี
+
+**ตัวอย่าง:**
+- Wishlist
+- Product recommendations
+- Reviews และ ratings
+- Social sharing
+
+### 4. **Potential Circle**
+- ฟีเจอร์ที่สร้างความแตกต่างจากคู่แข่ง
+- ช่วยรักษาฐานลูกค้า
+- นวัตกรรมและมูลค่าเพิ่ม
+
+**ตัวอย่าง:**
+- AR/VR product preview
+- AI personal shopping assistant
+- Loyalty rewards program
+- Same-day delivery
+- Live shopping features
+
+## ประโยชน์ของ Whole Product Plotting
+
+### 1. **การจัดลำดับความสำคัญที่ชัดเจน**
+ช่วยทีมเห็นว่าควรทำอะไรก่อนหลัง
+
+### 2. **การสื่อสารที่ดีขึ้น**
+Stakeholders เห็นภาพรวมและเข้าใจ scope ได้ง่าย
+
+### 3. **การตัดสินใจแบบ Data-Driven**
+ช่วยตัดสินใจว่าควรลงทุนในฟีเจอร์ไหน
+
+### 4. **หลีกเลี่ยง Feature Creep**
+กำหนดขอบเขตชัดเจน ไม่ทำฟีเจอร์เกิน
+
+### 5. **Product Roadmap Planning**
+วางแผนการพัฒนาแบบเป็นขั้นเป็นตอน
+
+## วิธีการใช้งาน Whole Product Plotting
+
+### ขั้นตอนการทำ Workshop
+
+1. **เตรียมวัสดุ**
+   - กระดาษใหญ่หรือ whiteboard
+   - Post-it notes หลายสี
+   - ปากกา
+
+2. **วาดวงกลมซ้อนกัน**
+   - เริ่มจากศูนย์กลาง (Core)
+   - วาดวงนอกออกไปทีละชั้น
+
+3. **Brainstorm Features**
+   - ให้ทีมเขียนฟีเจอร์ลง Post-it
+   - อย่าคิดมากในขั้นนี้ (Divergent Thinking)
+
+4. **จัดกลุ่มฟีเจอร์**
+   - ย้าย Post-it ไปวงที่เหมาะสม
+   - อภิปรายและโหวตถ้าไม่เห็นพ้อง
+
+5. **Review และ Prioritize**
+   - ทบทวนแต่ละชั้น
+   - ตัดฟีเจอร์ที่ไม่จำเป็น
+
+6. **สร้าง Action Plan**
+   - แปลงเป็น roadmap
+   - กำหนด timeline
+
+### เคล็ดลับการใช้งาน
+
+✅ **Do:**
+- เชิญ stakeholders ที่หลากหลาย (developers, designers, business)
+- เริ่มจาก customer needs
+- ใช้ data และ insights จริง
+- Review และ update เป็นประจำ
+
+❌ **Don't:**
+- ตัดสินใจตาม opinion ของคนๆ เดียว
+- ใส่ฟีเจอร์ทุกอย่างใน must-have
+- ลืมคิดถึง technical feasibility
+- ทิ้งผลลัพธ์ไว้เฉยๆ หลัง workshop
+
+## ตัวอย่างการประยุกต์ใช้
+
+### กรณีศึกษา: Mobile Banking App
+
+```
+Core:
+├─ ดูยอดเงิน
+├─ โอนเงิน
+└─ จ่ายบิล
+
+Must Haves:
+├─ Login ด้วย biometric
+├─ Transaction history
+├─ Statement download
+└─ Card management
+
+Augmented:
+├─ Spending analytics
+├─ Budget planning
+├─ Bill reminders
+└─ QR payment
+
+Potential:
+├─ AI financial advisor
+├─ Investment recommendations
+├─ Cryptocurrency wallet
+└─ Rewards cashback program
+```
+
+## เมื่อไหร่ควรใช้
+
+✅ **เหมาะกับ:**
+- เริ่มต้นโปรเจกต์ใหม่
+- วางแผน MVP (Minimum Viable Product)
+- ทบทวน product strategy
+- จัดลำดับความสำคัญของ backlog
+- สื่อสารกับ stakeholders
+
+❌ **ไม่เหมาะกับ:**
+- โปรเจกต์ที่มี scope ชัดเจนแล้ว
+- การตัดสินใจเร่งด่วน
+- ทีมเล็กมากๆ (1-2 คน)
+
+## เครื่องมือที่ใช้ร่วมได้
+
+- **Miro/Mural** - สำหรับ remote workshop
+- **FigJam** - collaboration tool
+- **Product Roadmap Tools** - แปลงเป็น timeline
+- **Jira/Azure DevOps** - แปลงเป็น user stories
+
+## สรุป
+
+Whole Product Plotting เป็นเทคนิคที่ช่วยให้ทีมเห็นภาพรวมของผลิตภัณฑ์แบบชั้นๆ ตั้งแต่ฟีเจอร์พื้นฐานไปจนถึงนวัตกรรมที่สร้างความแตกต่าง ช่วยในการจัดลำดับความสำคัญ วางแผน roadmap และสื่อสารกับ stakeholders ได้อย่างมีประสิทธิภาพ!
