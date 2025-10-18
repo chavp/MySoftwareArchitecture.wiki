@@ -1,4 +1,4 @@
-## [Yes! And...](https://openpracticelibrary.com/practice/yes-and/)
+# [Yes! And...](https://openpracticelibrary.com/practice/yes-and/)
 
 **"Yes! And..."** เป็นเทคนิคทีมเวิร์กที่มีต้นกำเนิดจากชุมชน Theatresports ที่ใช้ในการสร้างสรรค์ไอเดียจำนวนมาก
 
@@ -19,7 +19,9 @@
 ### ประโยชน์
 เทคนิคนีช่วยให้ทีมสามารถสร้างสรรค์ไอเดียร่วมกันอย่างสร้างสรรค์ โดยสร้างบรรยากาศที่เปิดกว้างและสนับสนุนการมีส่วนร่วมของทุกคน
 
-## [Wheel of Misfortune](https://openpracticelibrary.com/practice/wheel-of-misfortune/)
+***
+
+# [Wheel of Misfortune](https://openpracticelibrary.com/practice/wheel-of-misfortune/)
 
 ### **Wheel of Misfortune** เป็นเกมจำลองสถานการณ์เพื่อฝึกทักษะการจัดการปัญหาระบบ (incident response) สำหรับ on-call engineers
 
@@ -60,7 +62,9 @@
 
 สิ่งสำคัญที่สุด: **สนุกไปกับมัน!** 🎯
 
-## [Westrum's Cultural Typology Assessment](https://openpracticelibrary.com/practice/westrums-cultural-typology-assessment/)
+***
+
+# [Westrum's Cultural Typology Assessment](https://openpracticelibrary.com/practice/westrums-cultural-typology-assessment/)
 
 Westrum's Cultural Typology Assessment เป็นเครื่องมือในการประเมินวัฒนธรรมองค์กรที่พัฒนาโดย Ron Westrum ในปี 2004 เป็นแนวทางที่ช่วยให้เข้าใจและวัดผลวัฒนธรรมองค์กร โดยแบ่งออกเป็น 3 ประเภทหลัก:
 
