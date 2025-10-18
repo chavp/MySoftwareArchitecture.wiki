@@ -1,4 +1,4 @@
-## [World Coffee](https://openpracticelibrary.com/practice/world-coffee/)
+# [World Coffee](https://openpracticelibrary.com/practice/world-coffee/)
 
 **World Coffee** เป็นกระบวนการสนทนาที่มีโครงสร้าง ที่จำลองบรรยากาศผ่อนคลาย สร้างสรรค์ และน่าสนใจของร้านกาแฟ 
 
@@ -52,7 +52,9 @@
 
 **World Coffee** เหมาะสำหรับการสำรวจคำถามที่ซับซ้อน การระดมความคิด และการสร้างความเข้าใจร่วมกันในกลุ่มใหญ่
 
-## [Why do we exist](https://openpracticelibrary.com/practice/why-do-we-exist/)
+***
+
+# [Why do we exist](https://openpracticelibrary.com/practice/why-do-we-exist/)
 
 **"Why do we exist"** เป็นแบบฝึกหัดที่ให้ผู้เข้าร่วมจินตนาการว่าต้องอธิบายองค์กรของตนเองให้คนจากดาวเคราะห์อื่นฟัง
 
@@ -101,7 +103,9 @@
 
 แบบฝึกหัดนี้ไม่เพียงแต่จุดประกายความคิดสร้างสรรค์ แต่ยังส่งเสริมความเข้าใจร่วมกันภายในองค์กร เป็นวิธีที่ยอดเยี่ยมในการสำรวจมุมมองที่แตกต่างกันเกี่ยวกับปัจจุบันและอนาคตขององค์กร
 
-## [Whole Product Plotting](https://openpracticelibrary.com/practice/whole-product-plotting/)
+***
+
+# [Whole Product Plotting](https://openpracticelibrary.com/practice/whole-product-plotting/)
 
 **Whole Product Plotting** คือเทคนิคการวางแผนและกำหนดขอบเขตฟีเจอร์ของผลิตภัณฑ์หรือบริการแบบ visual โดยใช้การวาดวงกลมซ้อนกันหลายชั้น แต่ละชั้นแสดงถึงระดับรายละเอียดของผลิตภัณฑ์/บริการ
 
