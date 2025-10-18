@@ -1,4 +1,4 @@
-## [What If...](https://openpracticelibrary.com/practice/what-if/)
+# [What If...](https://openpracticelibrary.com/practice/what-if/)
 
 **"What If..."** เป็นกิจกรรมทีมที่มุ่งเน้นการระบุ "กฎเกณฑ์" หรือ "บรรทัดฐาน" ปัจจุบันรอบๆ ความท้าทายใดความท้าทายหนึ่ง แล้วลบกฎเกณฑ์หรือบรรทัดฐานหนึ่งข้อออกไปเพื่อขยายขอบเขตของไอเดียที่เป็นนวัตกรรม
 
@@ -42,7 +42,9 @@
 
 เทคนิคนี้มีประสิทธิภาพในการช่วยให้ทีมมองเห็นโอกาสใหม่ๆ ที่อาจถูกบดบังโดยกฎเกณฑ์หรือข้อจำกัดที่เราคิดว่ามีอยู่
 
-## [Weighted Shortest Job First (WSJF)](https://openpracticelibrary.com/practice/weighted-shortest-job-first/)
+***
+
+# [Weighted Shortest Job First (WSJF)](https://openpracticelibrary.com/practice/weighted-shortest-job-first/)
 
 **Weighted Shortest Job First (WSJF)** เป็นวิธีการประเมินรายการงานที่ให้ประโยชน์คุ้มค่าที่สุดและมีขนาดงานเล็กที่สุด เพื่อกำหนดลำดับความสำคัญของงานที่ควรทำก่อน
 
@@ -107,7 +109,9 @@ WSJF = Cost of Delay ÷ Job Size
 
 **WSJF** เป็นเครื่องมือที่มีประสิทธิภาพสูงในการจัดลำดับความสำคัญของงานโดยพิจารณาทั้งคุณค่าและขนาดงาน ช่วยให้ทีมสามารถตัดสินใจได้อย่างมีเหตุผลและสื่อสารได้ชัดเจน
 
-## [User Story Mapping & Value Slicing](https://openpracticelibrary.com/practice/user-story-mapping/)
+***
+
+# [User Story Mapping & Value Slicing](https://openpracticelibrary.com/practice/user-story-mapping/)
 
 **User Story Mapping** คือวิวัฒนาการของ Agile backlog แบบดั้งเดิม ที่ได้รับความนิยมโดย Jeff Patton ในปี 2008 เป็นเทคนิคการจัดการและวางแผน user stories แบบ visual ที่ช่วยให้เห็นภาพรวมของระบบและลำดับการทำงานได้ชัดเจนกว่า backlog แบบเดิม
 
