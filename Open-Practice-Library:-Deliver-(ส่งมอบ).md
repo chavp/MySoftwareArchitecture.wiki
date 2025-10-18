@@ -1,4 +1,4 @@
-## [Usability Testing](https://openpracticelibrary.com/practice/usability-testing/)
+# [Usability Testing](https://openpracticelibrary.com/practice/usability-testing/)
 
 **Usability Testing** เป็นกระบวนการที่ทีมสังเกตผู้ใช้งานจริงขณะโต้ตอบกับผลิตภัณฑ์
 
@@ -44,7 +44,9 @@
 
 **Usability Testing** เป็นเครื่องมือที่มีประสิทธิภาพสูงในการทำให้แน่ใจว่าผลิตภัณฑ์ตอบสนองความต้องการจริงของผู้ใช้และใช้งานง่าย โดยใช้ข้อมูลจากผู้ใช้จริงแทนการเดาหรือสมมติฐาน
 
-## [UI Design Workshop](https://openpracticelibrary.com/practice/ui-design-workshop/)
+***
+
+# [UI Design Workshop](https://openpracticelibrary.com/practice/ui-design-workshop/)
 
 **UI Design Workshop** เป็นกิจกรรมที่ผู้เข้าร่วมร่างสเก็ตช์ไอเดียคร่าวๆ สำหรับ user interface อย่างรวดเร็ว
 
@@ -92,7 +94,9 @@
 ### สรุป
 **UI Design Workshop** เป็นเครื่องมือที่มีประสิทธิภาพสูงในการเปลี่ยนความคิดนามธรรมให้เป็นดีไซน์ที่เป็นรูปธรรม สร้างการมีส่วนร่วมของทีม และเร่งความเร็วในการเริ่มต้นโครงการ โดยไม่ต้องพึ่งพา UX designer โดยเฉพาะ
 
-## [Technical Debt (หนี้ทางเทคนิค)](https://openpracticelibrary.com/practice/technical-debt/)
+***
+
+# [Technical Debt (หนี้ทางเทคนิค)](https://openpracticelibrary.com/practice/technical-debt/)
 
 **Technical Debt** คือแนวคิดที่สะท้อนถึงต้นทุนของการทำงานซ้ำที่เกิดจากการเลือกทางลัดหรือใช้วิธีแก้ปัญหาที่ง่ายกว่า แทนที่จะใช้แนวทางที่ดีกว่าแต่อาจใช้เวลานานกว่า
 
