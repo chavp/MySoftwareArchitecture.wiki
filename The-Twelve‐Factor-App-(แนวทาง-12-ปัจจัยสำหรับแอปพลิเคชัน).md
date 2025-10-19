@@ -1,5 +1,3 @@
-# The Twelve-Factor App (แนวทาง 12 ปัจจัยสำหรับแอปพลิเคชัน)
-
 ## ความหมายและที่มา
 
 The twelve-factor app เป็นแนวทางสำหรับสร้าง software-as-a-service apps ที่ถูกพัฒนาโดยวิศวกรที่ Heroku และได้รับการนำเสนอโดย Adam Wiggins ประมาณปี 2011
