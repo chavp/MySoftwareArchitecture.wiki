@@ -1,3 +1,8 @@
+Prompt
+Product = AI(Deploy(Build(Design(Human(Domain, AI)))))
+
+***
+
 $$Product = f_{AI} \circ f_{Deploy} \circ f_{Build} \circ f_{Design} \circ f_{Human}(Domain, AI)$$
 
 ***
